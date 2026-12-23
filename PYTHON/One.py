@@ -1,0 +1,1 @@
+print("Git and Python are ready!")
